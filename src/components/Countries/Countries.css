@@ -1,0 +1,22 @@
+.countries{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:20px;
+    text-align: center;
+        justify-content: center;
+
+}
+
+h1,h2,h3{
+    margin-left: 10px;
+        text-align: center;
+
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;   /* Horizontal center */
+    justify-content: center; /* Vertical center */
+}
